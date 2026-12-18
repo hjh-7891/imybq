@@ -1,0 +1,303 @@
+# 英语题库：每档 100 题（正确答案写在第一个选项位置，构建时自动打乱）
+英语|7|— How ___ you? — I'm fine, thank you.|are~is~am~be|主语是 you，be 动词用 are。
+英语|7|There ___ a book and two pens on the desk.|is~are~have~has|there be 句型遵循就近原则，靠近的是 a book，用 is。
+英语|7|My sister ___ to school by bike every day.|goes~go~going~went|一般现在时，主语第三人称单数，动词加 -es。
+英语|7|Look! The children ___ football on the playground.|are playing~play~plays~played|Look! 提示现在进行时。
+英语|7|I ___ TV with my parents last night.|watched~watch~watches~watching|last night 是一般过去时的标志。
+英语|7|There are two ___ on the desk.|boxes~boxs~box~boxies|以 x 结尾的名词变复数加 -es。
+英语|7|This is ___ useful book.|a~an~the~/|useful 以辅音音素 /j/ 开头，用 a。
+英语|7|The cat is hiding ___ the table.|under~on~in~at|“在桌子下面”用 under。
+英语|7|— ___ is your birthday? — It's on May 1st.|When~What~Where~Who|回答的是时间，用 When 提问。
+英语|7|He can ___ English and French.|speak~speaks~speaking~spoke|情态动词 can 后接动词原形。
+英语|7|— Whose book is this? — It's ___.|mine~my~me~I|此处需要名词性物主代词 mine。
+英语|7|I usually get up ___ six o'clock in the morning.|at~on~in~for|具体时刻前用 at。
+英语|7|There aren't ___ apples in the basket.|any~some~much~a|否定句中用 any。
+英语|7|What ___ your father do?|does~do~is~are|主语是第三人称单数，助动词用 does。
+英语|7|These ___ my new friends.|are~is~am~be|These 是复数，be 动词用 are。
+英语|7|___ you like some tea?|Would~Do~Are~Will|Would you like...? 是提出请求的固定句式。
+英语|7|Let's ___ shopping this afternoon.|go~to go~going~went|Let's 后接动词原形。
+英语|7|I'm good ___ playing basketball.|at~in~on~for|be good at 表示“擅长”。
+英语|7|Tom is taller ___ his brother.|than~then~as~like|比较级后用 than。
+英语|7|It's time ___ lunch.|for~to~of~with|It's time for + 名词。
+英语|7|She ___ have any brothers or sisters.|doesn't~don't~isn't~hasn't|一般现在时否定，主语第三人称单数用 doesn't。
+英语|7|How many ___ are there in your class?|students~student~a student~studenties|How many 后接可数名词复数。
+英语|7|— What's the weather like today? — ___|It's sunny.~It's Monday.~It's five o'clock.~It's mine.|问天气要用天气状况回答。
+英语|7|My birthday is ___ July.|in~on~at~for|月份前用 in。
+英语|7|He often ___ his homework after dinner.|does~do~doing~did|一般现在时，主语第三人称单数用 does。
+英语|7|— Where is my pen? — Look! It's ___ your bag.|in~on~at~of|“在包里”用 in。
+英语|7|The boy is interested ___ science.|in~at~on~for|be interested in 表示“对……感兴趣”。
+英语|7|I have ___ orange and two bananas.|an~a~the~/|orange 以元音音素开头，用 an。
+英语|7|— ___ do you go to school? — By bus.|How~What~Why~When|问方式用 How。
+英语|7|Don't ___ in the library.|talk~talks~talking~talked|祈使句否定用 Don't + 动词原形。
+英语|7|He is the ___ student in his class.|tallest~taller~tall~most tall|in his class 表示范围，用最高级。
+英语|7|My mother is a teacher. ___ works in a school.|She~He~Her~Hers|指代母亲用 She。
+英语|7|There ___ some milk in the glass.|is~are~have~has|milk 是不可数名词，用 is。
+英语|7|It's very cold outside. Please put ___ your coat.|on~up~off~in|put on 表示“穿上”。
+英语|7|— Thank you very much. — ___|You're welcome.~Thank you, too.~That's right.~Never mind.|对感谢的应答用 You're welcome。
+英语|7|I'd like ___ a cup of coffee.|to have~have~having~had|would like to do sth.。
+英语|7|The Greens ___ dinner now.|are having~is having~has~have|The Greens 指一家人，视为复数。
+英语|7|He was born ___ 2012.|in~on~at~for|年份前用 in。
+英语|7|Let me ___ you.|help~to help~helps~helping|let sb. do sth.。
+英语|7|— What does he look like? — ___|He is tall and thin.~He likes music.~He is a doctor.~He is fine.|问外貌，需回答体型特征。
+英语|7|We have four ___ in the morning.|classes~class~classis~classe|four 后接复数。
+英语|7|She is ___ honest girl.|an~a~the~/|honest 的 h 不发音，以元音音素开头，用 an。
+英语|7|The shop is open ___ Monday to Friday.|from~at~in~on|from...to... 表示时间起点和终点。
+英语|7|I don't like coffee, and my brother doesn't, ___.|either~too~also~neither|否定句末“也”用 either。
+英语|7|This is my ___ bike. (father)|father's~fathers~father~fathers'|表示“父亲的”用名词所有格 's。
+英语|7|What ___ you do last weekend?|did~do~does~are|last weekend 用一般过去时，助动词 did。
+英语|7|There ___ no water in the bottle.|is~are~be~have|water 不可数，用 is。
+英语|7|— ___ is the boy in red? — He is my cousin.|Who~What~Which~Where|问人是谁用 Who。
+英语|7|He spends two hours ___ his homework every day.|doing~do~does~did|spend time doing sth.。
+英语|7|It's important ___ us to learn English well.|for~of~to~with|It is + adj. + for sb. to do sth.。
+英语|7|I'm ___ in this story.|interested~interesting~interest~interests|人作主语用 -ed 形容词。
+英语|7|The film is very ___.|interesting~interested~interest~interests|物作主语用 -ing 形容词。
+英语|7|He is ___ of the two boys.|the taller~taller~tallest~the tallest|两者中较……用 the + 比较级。
+英语|7|I have ___ finished my homework.|already~yet~still~ever|肯定句中表示“已经”用 already。
+英语|7|There is ___ wrong with my bike.|something~anything~nothing~everything|肯定句中“有问题”用 something wrong。
+英语|7|Could you please ___ the window?|open~to open~opening~opened|Could you please do sth.?。
+英语|7|He is ___ than his brother at swimming.|better~good~well~best|比较级用 better，后接 than。
+英语|7|I'm looking forward to ___ from you.|hearing~hear~heard~hears|look forward to doing sth.。
+英语|7|We should ___ more trees to protect the environment.|plant~planting~plants~planted|should 后接动词原形。
+英语|7|— How far is it from your home to school? — ___|About two kilometers.~Twice a week.~Two hours ago.~Two o'clock.|问距离要回答路程。
+英语|7|My father usually goes to work ___ foot.|on~by~in~with|on foot 表示步行。
+英语|7|She has ___ eaten breakfast.|just~yet~ever~never mind|just 表示“刚刚”。
+英语|7|The book is ___ the desk, not in it.|on~in~under~with|“在桌子上”用 on。
+英语|7|I ___ my key yesterday.|lost~lose~loses~losing|yesterday 用一般过去时。
+英语|7|— Would you like to come to my party? — ___|Yes, I'd love to.~Yes, I would like.~No, I don't.~Yes, please don't.|对邀请的肯定应答用 Yes, I'd love to。
+英语|7|There are ___ months in a year.|twelve~twelfth~twelveth~the twelfth|表示数量用基数词 twelve。
+英语|7|December is the ___ month of the year.|twelfth~twelve~twelveth~twently|表示顺序用序数词 twelfth。
+英语|7|He is short, ___ his brother is tall.|but~so~because~or|前后转折用 but。
+英语|7|My hometown is a small village ___ the mountain.|at the foot of~on the foot of~in the foot of~under foot|at the foot of 表示“在……脚下”。
+英语|7|We must ___ the rules at school.|follow~follows~following~followed|must 后接动词原形。
+英语|7|I like music, ___ I can't sing well.|but~and~so~because|前后转折用 but。
+英语|7|He arrived ___ Beijing last Sunday.|in~at~to~on|大地点前用 arrive in。
+英语|7|She ___ a letter to her friend now.|is writing~writes~wrote~write|now 提示现在进行时。
+英语|7|It's a good idea ___ a walk after supper.|to take~take~taking~took|It's a good idea to do sth.。
+英语|7|The weather in Kunming is ___ than that in Beijing.|warmer~warm~warmest~the warmest|两者比较用比较级。
+英语|7|Would you mind ___ the door?|opening~open~to open~opened|mind doing sth.。
+英语|7|He is the boy ___ plays basketball well.|who~which~what~whose|先行词是人且作主语，用 who。
+英语|7|I'm sorry I'm late. — ___|That's all right.~You're welcome.~Thank you.~Never mind me.|对道歉的应答用 That's all right。
+英语|7|The children are ___ to see the pandas.|happy~happily~happiness~unhappy|be happy to do sth.。
+英语|7|I usually spend half an hour ___ English in the morning.|reading~read~reads~to read|spend time doing sth.。
+英语|7|The boy ___ blue is my brother.|in~on~at~with|“穿……颜色的衣服”用 in。
+英语|7|He has lived here ___ 2019.|since~for~in~at|since + 时间点，与现在完成时连用。
+英语|7|My mother often tells me ___ computer games too much.|not to play~to not play~don't play~not play|tell sb. not to do sth.。
+英语|7|___ is the first day of a week.|Sunday~Monday~Saturday~Friday|英语中一周的第一天是 Sunday。
+英语|7|I have been to Beijing ___.|twice~two~second~two time|表示次数用 once/twice/three times。
+英语|7|It ___ me half an hour to walk to school.|takes~spends~costs~pays|It takes sb. some time to do sth.。
+英语|7|Look at the sign. It ___ “No parking”.|says~speaks~talks~tells|标牌上的文字用 say。
+英语|7|— Must I finish it now? — No, you ___.|needn't~mustn't~can't~shouldn't|Must 引导的疑问句否定回答用 needn't。
+英语|7|Tom, ___ late for school again.|don't be~not be~aren't be~don't|否定祈使句用 Don't be。
+英语|7|There will ___ a football match tomorrow.|be~have~has~is|There will be 表示将来存在。
+英语|7|I think it's going to ___ tomorrow.|rain~rains~raining~rained|be going to 后接动词原形。
+英语|7|She is busy ___ her homework.|with~in~on~at|be busy with sth.。
+英语|7|The girl ___ long hair is my sister.|with~in~has~of|with 表示“带有”。
+英语|7|He likes playing ___ piano, but he doesn't like playing ___ football.|the; /~/; the~the; the~/; /|乐器前加 the，球类前不加冠词。
+英语|7|We had fun ___ in the river last summer.|swimming~swim~to swim~swims|have fun doing sth.。
+英语|7|— How long have you studied English? — ___|For three years.~Three years ago.~In three years.~After three years.|How long 用 for + 时间段回答。
+英语|7|It's raining hard. You'd better ___ at home.|stay~to stay~staying~stayed|had better do sth.。
+英语|7|The teacher asked us ___ quiet.|to keep~keep~keeping~kept|ask sb. to do sth.。
+英语|7|I'll call you as soon as I ___ there.|get~will get~got~getting|as soon as 引导的时间状语从句用一般现在时表将来。
+英语|7|___ careful you are, ___ mistakes you will make.|The more; the fewer~The more; the less~More; fewer~The most; the fewest|“越……越……”结构，mistakes 可数用 fewer。
+
+英语|8|He is good at ___ stories.|telling~tell~tells~told|be good at doing sth.。
+英语|8|If it ___ tomorrow, we will stay at home.|rains~will rain~rained~raining|主将从现，从句用一般现在时。
+英语|8|I ___ my homework when he called me.|was doing~did~have done~do|过去某时刻正在做，用过去进行时。
+英语|8|This book is much ___ than that one.|more interesting~interesting~most interesting~interested|多音节形容词比较级用 more。
+英语|8|She asked me ___ I could help her.|if~that~what~which|表示“是否”用 if 引导宾语从句。
+英语|8|I ___ in this city since 2020.|have lived~lived~live~am living|since + 时间点，用现在完成时。
+英语|8|The bridge ___ in 1990.|was built~built~is built~has built|过去时被动语态。
+英语|8|He suggested ___ out for a walk.|going~to go~go~went|suggest doing sth.。
+英语|8|It's very cold. You'd better ___ on your coat.|put~to put~putting~puts|had better do sth.。
+英语|8|The more you read, the ___ you will be.|wiser~wise~wisest~more wise|“the + 比较级, the + 比较级”结构。
+英语|8|I don't know ___ the meeting will begin.|when~when will~what time will~that when|宾语从句用陈述语序。
+英语|8|They ___ to the Great Wall twice.|have been~have gone~went~go|have been to 表示“去过（已回来）”。
+英语|8|My bike is broken. I'll have it ___.|repaired~repair~repairing~to repair|have sth. done 表示“让人做某事”。
+英语|8|She is used to ___ up early.|getting~get~got~gets|be used to doing sth.。
+英语|8|He used to ___ in the countryside.|live~living~lived~lives|used to do sth. 表示“过去常常”。
+英语|8|Not only he but also I ___ interested in music.|am~is~are~be|not only...but also 遵循就近原则。
+英语|8|The room ___ every day.|is cleaned~cleans~cleaned~is cleaning|一般现在时被动语态。
+英语|8|He didn't go to school ___ he was ill.|because~so~but~though|表示原因用 because。
+英语|8|___ hard, and you will succeed.|Work~Working~To work~Worked|祈使句 + and + 陈述句结构。
+英语|8|This is the most interesting book ___ I have ever read.|that~which~who~what|先行词被最高级修饰时用 that。
+英语|8|I'd rather ___ at home than go out.|stay~to stay~staying~stayed|would rather do sth. than do sth.。
+英语|8|It's no use ___ over spilt milk.|crying~cry~to cry~cried|It's no use doing sth.。
+英语|8|He was made ___ the room.|to clean~clean~cleaning~cleaned|make 变被动后不定式要带 to。
+英语|8|We will have a picnic if it ___ fine this Sunday.|is~will be~was~being|条件状语从句用一般现在时。
+英语|8|She has ___ finished her work, so she can go home.|already~yet~ever~ago|肯定句“已经”用 already。
+英语|8|Neither of the answers ___ correct.|is~are~be~were|neither of + 复数名词作主语视为单数。
+英语|8|The girl is ___ young to go to school.|too~so~very~much|too...to... 表示“太……而不能……”。
+英语|8|He speaks English ___ than his sister.|more fluently~fluent~most fluently~fluently|副词比较级用 more fluently。
+英语|8|___ of them has been to Shanghai.|None~No one~Nobody~Nothing|none of + 复数，谓语用单数。
+英语|8|I prefer music ___ is quiet and gentle.|that~who~what~whose|先行词是物，用 that/which。
+英语|8|We must stop ___ the environment.|polluting~pollute~polluted~to pollute|stop doing 表示“停止做（正在做的事）”。
+英语|8|The plane ___ when we got to the airport.|had taken off~took off~has taken off~takes off|“过去的过去”用过去完成时。
+英语|8|— How long have you ___ the bike? — For two years.|had~bought~borrowed~got|延续性动词 had 才能与 how long 连用。
+英语|8|He is the only person ___ can solve the problem.|that~which~who~what|先行词被 only 修饰时用 that。
+英语|8|They arrived ___ the village at midnight.|at~in~to~on|小地点用 arrive at。
+英语|8|The teacher told us that the earth ___ around the sun.|goes~went~go~going|客观真理用一般现在时。
+英语|8|If I ___ you, I would accept the offer.|were~am~was being~be|虚拟语气中 be 动词用 were。
+英语|8|The boy is old enough ___ himself.|to dress~dressing~dress~dressed|adj. + enough to do sth.。
+英语|8|He spends much time ___ computer games.|on~in~with~at|spend time on sth.。
+英语|8|The homework ___ by the students yesterday.|was finished~finished~is finished~has finished|过去时被动语态 + by 短语。
+英语|8|I haven't seen him ___ last week.|since~for~in~at|since + 时间点。
+英语|8|It is said that the film is worth ___.|seeing~see~to see~saw|be worth doing sth.。
+英语|8|She kept ___ although she was tired.|working~work~to work~worked|keep doing sth.。
+英语|8|The more careful you are, the ___ mistakes you'll make.|fewer~few~less~little|mistakes 可数，用 fewer。
+英语|8|They are looking forward to ___ you again.|seeing~see~saw~seen|look forward to doing sth.。
+英语|8|He asked me where I ___ from.|came~come~coming~comes|宾语从句时态与主句一致，用过去时。
+英语|8|___ he is young, he knows a lot.|Although~Because~So~If|让步关系用 Although。
+英语|8|The little girl is afraid ___ going out alone.|of~to~at~for|be afraid of doing sth.。
+英语|8|We have ___ homework today than yesterday.|less~fewer~little~few|homework 不可数，用 less。
+英语|8|The book on the desk ___ to Mary.|belongs~belong~is belonged~belonging|belong to 不用被动，主语单数加 -s。
+英语|8|Would you please ___ me a hand?|give~to give~giving~gave|Would you please do sth.?。
+英语|8|He has been in Beijing ___ three years.|for~since~in~at|for + 时间段。
+英语|8|The reason ___ he was late is that he missed the bus.|why~which~what~when|reason 后接 why 引导定语从句。
+英语|8|Don't forget ___ the lights when you leave.|to turn off~turning off~turn off~turned off|forget to do 表示“忘记要做”。
+英语|8|I remember ___ him somewhere before.|meeting~to meet~meet~met|remember doing 表示“记得做过”。
+英语|8|The population of China ___ larger than that of Japan.|is~are~be~were|population 作整体视为单数。
+英语|8|He is one of the best ___ in our school.|students~student~a student~student's|one of + 最高级 + 复数名词。
+英语|8|___ the bad weather, the match was put off.|Because of~Because~As~Since|后接名词短语用 because of。
+英语|8|The girl ___ we met yesterday is a singer.|whom~which~what~whose|先行词是人且作宾语，用 whom。
+英语|8|He didn't tell me ___.|when he would come~when would he come~when he will come~when will he come|宾语从句用陈述语序。
+英语|8|She is ___ girl that everyone likes her.|so kind a~such kind a~so a kind~such a kind|so + adj. + a + n. 结构。
+英语|8|It's important to keep ___ good health.|in~on~at~with|keep in good health 固定搭配。
+英语|8|The shoes are too small. Would you show me ___?|another pair~other pair~the other pair~others pair|“另一双”用 another pair。
+英语|8|I have two brothers. One is a doctor, ___ is a teacher.|the other~another~other~others|两者中的另一个用 the other。
+英语|8|He runs ___ than any other student in his class.|faster~fast~fastest~the fastest|比较级 + than any other 表最高级含义。
+英语|8|___ great progress he has made!|What~How~What a~How a|progress 不可数，用 What。
+英语|8|___ beautiful the flowers are!|How~What~What a~How a|How + adj. + 主语 + 谓语。
+英语|8|The film began ___ we arrived.|as soon as~as soon~so soon as~soon|as soon as 引导时间状语从句。
+英语|8|She was so tired that she could ___ walk.|hardly~hard~harder~hardest|hardly 意为“几乎不”。
+英语|8|The boy is used to ___ to school by bike.|going~go~went~goes|be used to doing sth.。
+英语|8|I'd like to have my hair ___ this afternoon.|cut~cutting~to cut~cuts|have sth. done。
+英语|8|They will finish the work ___ two days.|in~after~for~since|将来时“in + 时间段”表示“……之后”。
+英语|8|Neither Tom nor his parents ___ at home now.|are~is~was~be|neither...nor 就近原则，parents 为复数。
+英语|8|The teacher explained the rule ___ us.|to~for~with~at|explain sth. to sb.。
+英语|8|He can't help ___ when he watches the funny film.|laughing~laugh~to laugh~laughed|can't help doing 表示“忍不住做”。
+英语|8|___ hard he works, he can't catch up with others.|However~Whatever~Whoever~Wherever|However + adj./adv. 引导让步状语从句。
+英语|8|The new library ___ next year.|will be built~will build~builds~built|将来时被动语态。
+英语|8|He has ___ friends here, so he feels lonely.|few~a few~little~a little|friend 可数，表“几乎没有”用 few。
+英语|8|It was in 2008 ___ the Olympic Games were held in Beijing.|that~when~which~where|强调句型 It was...that...。
+英语|8|She hardly knows him, ___ she?|does~doesn't~is~isn't|hardly 是否定词，反义疑问部分用肯定。
+英语|8|The child is too young to dress ___.|himself~he~his~him|dress oneself 表示“自己穿衣”。
+英语|8|We had better ___ the meeting until next week.|put off~to put off~putting off~puts off|had better do sth.。
+英语|8|All the students were ___ at the ___ news.|excited; exciting~exciting; excited~excited; excited~exciting; exciting|人用 -ed，物用 -ing。
+英语|8|The problem is too difficult for us ___.|to solve~solving~solve~solved|too...to... 结构后用动词原形。
+英语|8|The number of students in our school ___ about 1,000.|is~are~have~has|the number of 作主语视为单数。
+英语|8|A number of students ___ playing on the playground.|are~is~was~has|a number of 作主语视为复数。
+英语|8|He speaks English as ___ as his teacher.|fluently~fluent~more fluently~most fluently|as...as 中间用原级。
+英语|8|I didn't go to bed ___ I finished my homework.|until~when~while~since|not...until... 表示“直到……才……”。
+英语|8|She was walking along the street ___ she met an old friend.|when~while~as~until|过去某时突然发生，用 when。
+英语|8|___ you work hard, you will fail.|Unless~If~Because~Though|unless 表示“除非”。
+英语|8|The Olympic Games ___ every four years.|take place~are taken place~takes place~taken place|take place 无被动，主语复数用原形。
+英语|8|He is the man ___ house was destroyed in the fire.|whose~who~which~that|表示所属关系用 whose。
+英语|8|You must return the book ___ you leave.|before~until~while~since|“离开之前”用 before。
+
+英语|9|He suggested ___ (go) there by train.|going~to go~go~went|suggest doing sth.。
+英语|9|This is the boy ___ won the first prize.|who~which~whom~what|先行词是人且作主语。
+英语|9|By the time I got to the cinema, the film ___.|had begun~began~has begun~begins|“过去的过去”用过去完成时。
+英语|9|Neither he nor I ___ right.|am~is~are~be|neither...nor 就近原则。
+英语|9|Could you tell me ___?|where the station is~where is the station~the station where is~where the station|宾语从句用陈述语序。
+英语|9|The trees ___ by the students last spring.|were planted~planted~are planted~plant|last spring 为过去时，且树是被种，用过去时被动语态。
+英语|9|It's the third time that he ___ to Beijing.|has been~was~had been~is|It's the + 序数词 + time + that 后用现在完成时。
+英语|9|I would rather ___ than stay at home.|go out~to go out~going out~went out|would rather do sth. than do sth.。
+英语|9|The reason ___ he failed is that he was careless.|why~which~that~what|reason 后接 why。
+英语|9|Hardly ___ he arrived when it began to rain.|had~has~did~does|hardly...when 用过去完成时并部分倒装。
+英语|9|He is the only one of the students who ___ been to London.|has~have~is~are|one of 前有 the only 时，从句谓语用单数。
+英语|9|___ hard, or you will fail the exam.|Work~Working~To work~Worked|祈使句 + or + 陈述句。
+英语|9|The book ___ cover is blue is mine.|whose~which~that~who|whose 修饰名词 cover。
+英语|9|I don't think he is right, ___?|is he~isn't he~do I~don't I|否定前移的反义疑问部分看从句并用肯定。
+英语|9|He was seen ___ the room just now.|to enter~enter~entered~entering|see sb. do 变被动后要加 to。
+英语|9|We are considering ___ a new plan.|making~to make~make~made|consider doing sth.。
+英语|9|The homework ___ on time, or the teacher will be angry.|must be handed in~must hand in~must be handed~handed in|情态动词被动语态 must be done。
+英语|9|I have never seen ___ interesting film.|such an~so an~such a~so|such + a/an + adj. + n.。
+英语|9|___ he said at the meeting surprised us all.|What~That~Which~Whether|主语从句缺宾语，用 What。
+英语|9|The girl is looking forward to ___ a letter from her pen pal.|receiving~receive~received~receives|look forward to doing。
+英语|9|He asked me ___ I had finished the work.|whether~that~what~which|表示“是否”用 whether/if。
+英语|9|No sooner ___ the classroom than the bell rang.|had I entered~I had entered~did I enter~I entered|no sooner...than 部分倒装用过去完成时。
+英语|9|The more you practice, ___ you will speak.|the more fluently~the most fluently~more fluently~most fluently|the + 比较级, the + 比较级。
+英语|9|___ from space, the earth looks like a blue ball.|Seen~Seeing~To see~See|earth 与 see 是被动关系，用过去分词。
+英语|9|The teacher, as well as the students, ___ going to visit the museum.|is~are~were~be|as well as 后谓语与前者一致。
+英语|9|It is high time that we ___ our environment.|protected~protect~will protect~protecting|It is high time that + 过去式（虚拟）。
+英语|9|I wish I ___ fly like a bird.|could~can~will~may|wish 从句用虚拟语气 could。
+英语|9|The problem ___ we should go there is not decided.|whether~if~that~what|介词后或同位语从句用 whether。
+英语|9|Not until he came back ___ the truth.|did I know~I knew~I know~knew I|not until 置于句首，主句部分倒装。
+英语|9|This is the very book ___ I want to buy.|that~which~who~whom|先行词被 the very 修饰，用 that。
+英语|9|He devoted all his life to ___ others.|helping~help~helped~helps|devote...to doing sth.。
+英语|9|The homework ___ by now.|should have been finished~should finish~should be finishing~should have finished|“到目前应该已完成”用 should have been done。
+英语|9|___ having failed twice, he didn't give up.|Despite~Although~Because~Since|后接动名词短语用 Despite。
+英语|9|There is no doubt ___ he will succeed.|that~whether~if~what|no doubt that 引导同位语从句。
+英语|9|He made ___ clear that he would not give up.|it~this~that~what|make it clear that 形式宾语。
+英语|9|The meeting ___ tomorrow is very important.|to be held~held~holding~hold|不定式被动表示将来的被动动作。
+英语|9|She is the girl ___ I think is the best singer.|who~whom~which~whose|插入语 I think 后仍需关系代词作主语。
+英语|9|I'd appreciate it ___ you could help me.|if~whether~that~when|appreciate it if 固定结构。
+英语|9|Only after he left ___ how much he loved her.|did he realize~he realized~he did realize~realized he|only + 状语置于句首，主句部分倒装。
+英语|9|The film is well worth ___ a second time.|seeing~to see~see~saw|be worth doing。
+英语|9|He is said ___ abroad for further study.|to have gone~to go~going~went|be said to have done 表示动作已完成。
+英语|9|___ the sun rises in the west, I would believe you.|If~Unless~Whether~When|与事实相反的假设，用 If 虚拟条件。
+英语|9|We must prevent the river from ___ polluted.|being~be~is~been|prevent...from being done。
+英语|9|Nobody but the twins ___ late for class yesterday.|was~were~are~is|but 后谓语与前面的 nobody 一致。
+英语|9|The little boy ___ to bed until his mother came back.|didn't go~doesn't go~not go~went|not...until 结构。
+英语|9|___ I explained the rule twice, he still didn't understand.|Though~Because~So~If|让步关系用 Though。
+英语|9|It's no good ___ about the past.|complaining~complain~to complain~complained|It's no good doing sth.。
+英语|9|He ran so fast ___ we couldn't catch him.|that~which~what~as|so...that... 引导结果状语从句。
+英语|9|The house ___ windows face south is warm in winter.|whose~which~that~who|whose 表示所属。
+英语|9|I'll never forget the day ___ I joined the army.|when~which~that~what|先行词是时间且作状语，用 when。
+英语|9|She speaks English ___ she were an American.|as if~as~like~even if|as if + 虚拟语气。
+英语|9|___ finished his homework, he went out to play.|Having~Have~To have~Had|完成动作在前，用现在分词完成式。
+英语|9|The more trees we plant, ___ our city will be.|the more beautiful~more beautiful~most beautiful~the most beautiful|the + 比较级, the + 比较级。
+英语|9|He was so absorbed in the book that he didn't notice me ___ in.|come~came~coming~to come|notice sb. do sth.。
+英语|9|It was not until midnight ___ the rain stopped.|that~when~which~while|not until 的强调句用 that。
+英语|9|We have no choice but ___ the truth.|to tell~tell~telling~told|have no choice but to do。
+英语|9|___ in 1988, the factory has a long history.|Built~Building~To build~Build|factory 与 build 是被动关系。
+英语|9|The teacher demanded that the homework ___ at once.|be handed in~was handed in~is handed in~hand in|demand 后从句用 (should) do 虚拟。
+英语|9|I'd rather you ___ tomorrow.|came~come~will come~coming|would rather + 从句用过去式表虚拟。
+英语|9|He is not the man ___ he used to be.|that~who~which~what|关系代词 that 作表语。
+英语|9|The moment ___ he saw her, he knew she was the one.|when~which~that~what|the moment 作连词引导时间状语。
+英语|9|It's important that everyone ___ present at the meeting.|be~is~was~will be|It's important that 从句用 (should) be。
+英语|9|She had her wallet ___ on the bus.|stolen~steal~stealing~to steal|have sth. done 表遭遇。
+英语|9|___ you go, you should remember your roots.|Wherever~Whatever~Whoever~Whenever|让步状语从句用 Wherever。
+英语|9|The population of the city ___ doubled in ten years.|has~have~are~were|population 作整体用单数。
+英语|9|He prefers reading ___ watching TV.|to~than~rather~instead|prefer doing to doing。
+英语|9|___ many times, but he still forgot.|He was told~Having been told~Told~Being told|有 but 连接并列句，需完整主谓。
+英语|9|The reason why he was absent was ___ he was ill.|that~because~why~for|表语从句用 that。
+英语|9|___ we can't get enough water, we'll have to leave.|Since~Though~Unless~If only|原因状语从句用 Since。
+英语|9|Hardly had she sat down ___ the phone rang.|when~than~then~while|hardly...when 固定搭配。
+英语|9|The bridge ___ now will be completed next month.|being built~built~building~to build|现在分词被动表示正在被建。
+英语|9|He is the last person ___ tell a lie.|to~who~that~which|the last person to do sth.。
+英语|9|I could have passed the exam if I ___ harder.|had studied~studied~study~would study|与过去事实相反的虚拟条件句。
+英语|9|You can't imagine what difficulty we had ___ the work.|finishing~to finish~finish~finished|have difficulty (in) doing。
+英语|9|___ he is a child, he knows a lot about science.|Though~Because~Since~So|让步用 Though。
+英语|9|The moment the teacher came in, the students stopped ___.|talking~to talk~talk~talked|stop doing 停止正在做的事。
+英语|9|The old man lives ___ but he never feels ___.|alone; lonely~lonely; alone~alone; alone~lonely; lonely|alone 指独自，lonely 指孤独。
+英语|9|___ from the top of the hill, the city looks beautiful.|Seen~Seeing~To see~See|city 与 see 是被动关系。
+英语|9|He didn't attend the meeting, ___ made us unhappy.|which~that~what~who|非限制性定语从句指代整句用 which。
+英语|9|Only when you grow up ___ the truth.|will you know~you will know~you know~do you know|only + 从句置于句首，主句倒装。
+英语|9|The new policy will ___ into effect next month.|come~be come~coming~came|come into effect 无被动。
+英语|9|She insisted that he ___ the truth at once.|tell~told~tells~telling|insist 表“坚持要求”用 (should) do。
+英语|9|It was in the library ___ I met him.|that~where~which~when|强调地点状语的强调句用 that。
+英语|9|___ is known to all, the earth moves around the sun.|As~It~That~What|As 引导非限制性定语从句。
+英语|9|What he said at the meeting ___ us deeply.|moved~move~moving~moves|What 引导主语从句视为单数。
+英语|9|He's never been abroad, ___ he?|has~hasn't~is~isn't|never 为否定词，反义部分用肯定。
+英语|9|The problem ___ at the meeting now is very important.|being discussed~discussed~discussing~to discuss|正在被讨论用 being done。
+英语|9|I have no idea ___ he will come or not.|whether~if~that~what|与 or not 连用只能用 whether。
+英语|9|He devoted himself ___ the poor.|to helping~to help~help~helped|devote oneself to doing。
+英语|9|___ in a hurry, he forgot his key.|Leaving~Left~To leave~Leave|分词作状语，逻辑主语是 he。
+英语|9|The girl ___ in red is my cousin.|dressed~dressing~dress~to dress|be dressed in 表穿着。
+英语|9|You should have told me earlier, ___?|shouldn't you~didn't you~haven't you~should you|should have done 的反义疑问用 shouldn't。
+英语|9|So absorbed ___ in his work that he forgot to eat.|was he~he was~did he~he did|so + adj. 置于句首要倒装。
+英语|9|The book, ___ I bought yesterday, is very useful.|which~that~what~who|非限制性定语从句指物用 which。
+英语|9|___ the rain, the football match was cancelled.|Because of~Because~As~Since|后接名词用 Because of。
+英语|9|It takes great courage ___ the truth.|to tell~tell~telling~told|It takes + 名词 + to do。
+英语|9|He would have come if he ___ time.|had had~had~has~would have|与过去相反的虚拟条件句。
+英语|9|I don't doubt ___ he can do it well.|that~whether~if~what|doubt 否定句用 that 引导。
+英语|9|The students are busy ___ for the exam.|preparing~prepare~to prepare~prepared|be busy doing。
+英语|8|The girl ___ glasses is my cousin.|with~in~on~of|with 表示“戴着”，作定语修饰 the girl。
+英语|8|He has ___ money than his brother.|less~fewer~little~few|money 不可数，比较级用 less。
+英语|8|___ do you think of the film?|What~How~Which~Why|What do you think of...? 询问看法。
+英语|8|I saw him ___ the violin when I passed by.|playing~play~played~to play|see sb. doing 强调正在进行。
+英语|8|The old man ___ for two years.|has been dead~has died~died~dies|die 是短暂动词，与时间段连用须用 be dead。
+英语|8|It's the first time that I ___ here.|have been~was~had been~am|It's the first time that + 现在完成时。
+英语|8|She is the girl ___ hair is long and black.|whose~who~which~that|whose 表示所属关系。
+英语|9|He is considering ___ abroad for further study.|going~to go~go~went|consider doing sth.。

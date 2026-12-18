@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="paper" data-style="glass" data-show-sec="on" data-show-date="on">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>全站排行榜 · 杨不尖的小站</title>
+<meta name="description" content="杨不尖的小站全站排行榜：按每件作品的全站打开次数算热度，从高到低排。">
+<meta name="theme-color" content="#f7f3ea">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/icon-32.png">
+<link rel="apple-touch-icon" href="assets/img/icon-180.png">
+<link rel="stylesheet" href="assets/css/style.css">
+<script src="assets/js/theme.js"></script>
+<script>
+  (function () {
+    var d = document.documentElement, s = {};
+    try { s = JSON.parse(localStorage.getItem('qlab:settings') || '{}') || {}; } catch (e) {}
+    var mode = /^(auto|paper|night)$/.test(s.theme) ? s.theme : 'auto';
+    var dark = mode === 'night' || (mode === 'auto' && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+    d.setAttribute('data-theme', dark ? 'night' : 'paper');
+    d.setAttribute('data-style', s.style === 'flat' ? 'flat' : 'glass');
+    if (window.SITE_THEME) window.SITE_THEME.apply(d, s.accent || 'clay', dark);
+    var meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.setAttribute('content', dark ? '#0e1218' : '#f7f3ea');
+  })();
+</script>
+</head>
+
+<body>
+<a class="skip" href="#main">跳到正文</a>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="brand" href="index.html" aria-label="杨不尖的小站 首页">
+      <img src="assets/img/icon-180.png" alt="" width="30" height="30">
+      <strong>杨不尖的小站</strong>
+    </a>
+    <nav class="site-nav" aria-label="主导航">
+      <a href="index.html" data-nav="home">起始页</a>
+      <a href="index.html#tiles" data-nav="tiles">创意工坊</a>
+      <a href="rank.html" data-nav="rank" class="is-active">排行榜</a>
+      <a href="about.html" data-nav="about">关于本站</a>
+      <a href="changelog.html" data-nav="changelog">更新记录</a>
+    </nav>
+    <div class="head-actions">
+      <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="切换到夜间模式">
+        <span class="dot" aria-hidden="true"></span><span data-theme-label>夜读</span>
+      </button>
+      <button class="icon-btn" type="button" data-settings-toggle aria-label="打开设置" aria-expanded="false" aria-controls="settings-panel">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="page">
+  <div class="wrap page-inner">
+    <div class="page-head">
+      <p class="kicker">全站排行榜</p>
+      <h1>谁被打开得最多</h1>
+      <p class="lead">热度不看手填的分数，只看真实的打开次数：从工坊卡片、详情页或这张榜上点进作品，都会给那件作品加一次。</p>
+    </div>
+
+    <div class="page-card">
+      <div class="rank-summary">
+        <div class="rank-stat">
+          <b data-rank-total>0</b>
+          <span>全站打开次数</span>
+        </div>
+        <p class="rank-state" data-rank-state>正在读取云端统计…</p>
+      </div>
+
+      <div class="rank-list" data-rank-list aria-live="polite">
+        <p class="rank-empty">正在读作品列表…</p>
+      </div>
+
+      <h2>怎么算的</h2>
+      <ul>
+        <li><strong>一次打开</strong>：从首页推荐卡、常用入口、创意工坊卡片详情里的「打开作品」、或这张榜点进作品，各算一次。</li>
+        <li><strong>热度</strong>：直接等于该作品累计打开次数，工坊「热度」排序与这张榜都用它。</li>
+        <li><strong>存在哪</strong>：云端计数在 Cloudflare KV（<code>opens:totals</code>），接口 <code>/api/opens</code>；没绑 KV 或离线时自动退回本机 localStorage，只影响你自己看到的名次。</li>
+        <li><strong>防刷</strong>：同一 IP 每分钟最多记 60 次，超出直接丢弃；计数为近似值，不追求精确到个位。</li>
+      </ul>
+
+      <p class="page-foot">
+        <span>作者 杨博骞 · 2026-12-18</span>
+        <a href="index.html#tiles">去创意工坊</a>
+        <a href="index.html">回到起始页</a>
+      </p>
+    </div>
+  </div>
+</main>
+
+<div class="settings" data-settings id="settings-panel" role="dialog" aria-modal="false" aria-labelledby="settings-title">
+  <div class="settings-head">
+    <h2 id="settings-title">设置</h2>
+    <button class="settings-close" type="button" data-settings-close aria-label="关闭设置">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+  </div>
+  <div class="field">
+    <span class="field-label">主题</span>
+    <div class="seg" role="group" aria-label="主题">
+      <button type="button" data-set-theme="auto" class="is-on" aria-pressed="true">跟随系统</button>
+      <button type="button" data-set-theme="paper" aria-pressed="false">纸感</button>
+      <button type="button" data-set-theme="night" aria-pressed="false">夜读</button>
+    </div>
+  </div>
+  <div class="field">
+    <span class="field-label">风格</span>
+    <div class="seg" role="group" aria-label="风格">
+      <button type="button" data-set-style="glass" class="is-on" aria-pressed="true">玻璃</button>
+      <button type="button" data-set-style="flat" aria-pressed="false">扁平</button>
+    </div>
+  </div>
+  <div class="field">
+    <span class="field-label">强调色</span>
+    <div class="swatches" role="group" aria-label="强调色">
+      <button type="button" class="swatch is-on" data-set-accent="clay" aria-pressed="true" style="background:#e2552d" aria-label="陶土橙"></button>
+      <button type="button" class="swatch" data-set-accent="moss" aria-pressed="false" style="background:#2f6e5b" aria-label="松墨绿"></button>
+      <button type="button" class="swatch" data-set-accent="indigo" aria-pressed="false" style="background:#3b5ba9" aria-label="靛青蓝"></button>
+      <button type="button" class="swatch" data-set-accent="plum" aria-pressed="false" style="background:#8d4a86" aria-label="梅子紫"></button>
+    </div>
+  </div>
+  <div class="settings-foot">
+    <span>所有设置只保存在这台设备的浏览器里，不上传服务器。</span>
+    <button class="reset-btn" type="button" data-set-reset>恢复默认设置</button>
+  </div>
+</div>
+
+<script src="assets/js/config.js" defer></script>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>

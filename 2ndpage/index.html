@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="paper" data-style="glass" data-show-sec="on" data-show-date="on">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>作品目录 · 杨不尖的小站</title>
+<meta name="description" content="杨不尖的小站里所有答题作品的入口，一件一个目录。">
+<meta name="theme-color" content="#f7f3ea">
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/img/icon-32.png">
+<link rel="apple-touch-icon" href="../assets/img/icon-180.png">
+<link rel="stylesheet" href="../assets/css/style.css">
+<script src="../assets/js/theme.js"></script>
+<script>
+  (function () {
+    var d = document.documentElement, s = {};
+    try { s = JSON.parse(localStorage.getItem('qlab:settings') || '{}') || {}; } catch (e) {}
+    var mode = /^(auto|paper|night)$/.test(s.theme) ? s.theme : 'auto';
+    var dark = mode === 'night' || (mode === 'auto' && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+    d.setAttribute('data-theme', dark ? 'night' : 'paper');
+    d.setAttribute('data-style', s.style === 'flat' ? 'flat' : 'glass');
+    if (window.SITE_THEME) window.SITE_THEME.apply(d, s.accent || 'clay', dark);
+  })();
+</script>
+</head>
+
+<body>
+<a class="skip" href="#main">跳到正文</a>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="brand" href="../index.html" aria-label="杨不尖的小站 首页">
+      <img src="../assets/img/icon-180.png" alt="" width="30" height="30">
+      <strong>杨不尖的小站</strong>
+    </a>
+    <nav class="site-nav" aria-label="主导航">
+      <a href="../index.html">起始页</a>
+      <a href="../index.html#tiles">创意工坊</a>
+      <a href="../about.html">关于本站</a>
+      <a href="../changelog.html">更新记录</a>
+    </nav>
+    <div class="head-actions">
+      <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="切换到夜间模式">
+        <span class="dot" aria-hidden="true"></span><span data-theme-label>夜读</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="page">
+  <div class="wrap page-inner">
+    <div class="page-head">
+      <p class="kicker">作品目录</p>
+      <h1>2ndpage</h1>
+      <p class="lead">所有游戏都放在这里，一件作品一个目录：<code>/2ndpage/项目名/文件名</code>。</p>
+    </div>
+
+    <div class="page-card">
+      <h2>心算挑战</h2>
+      <p class="kv"><span>目录</span><span><code>/2ndpage/math/index.html</code></span></p>
+      <p class="kv"><span>入口</span><span><a href="math/index.html">math/index.html</a> · <a href="math/math.html">math/math.html</a> · <a href="math/info.html">math/info.html</a></span></p>
+      <p class="kv"><span>版本</span><span>v3.3.0 · 四档限时口算</span></p>
+
+      <p style="margin-top:20px"><a href="../index.html">← 回到小站首页</a></p>
+    </div>
+  </div>
+</main>
+</body>
+</html>

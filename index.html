@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="paper" data-style="glass" data-show-sec="on" data-show-date="on">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>杨不尖的小站 · 起始页</title>
+<meta name="description" content="杨不尖的小站：一张起始页、一间创意工坊，心算挑战这件答题作品的入口就在这里。">
+<meta name="theme-color" content="#f7f3ea">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/icon-32.png">
+<link rel="apple-touch-icon" href="assets/img/icon-180.png">
+<link rel="stylesheet" href="assets/css/style.css">
+<script src="assets/js/theme.js"></script>
+<script>
+  /* 首屏前同步主题/风格/强调色/显示开关，避免闪一下默认样式 */
+  (function () {
+    var d = document.documentElement;
+    var s = {};
+    try { s = JSON.parse(localStorage.getItem('qlab:settings') || '{}') || {}; } catch (e) {}
+    var mode = /^(auto|paper|night)$/.test(s.theme) ? s.theme : 'auto';
+    var dark = mode === 'night' || (mode === 'auto' && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+    d.setAttribute('data-theme', dark ? 'night' : 'paper');
+    d.setAttribute('data-style', s.style === 'flat' ? 'flat' : 'glass');
+    d.setAttribute('data-show-sec', s.sec === false ? 'off' : 'on');
+    d.setAttribute('data-show-date', s.date === false ? 'off' : 'on');
+    if (window.SITE_THEME) window.SITE_THEME.apply(d, s.accent || 'clay', dark);
+    var meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.setAttribute('content', dark ? '#0e1218' : '#f7f3ea');
+  })();
+  if (location.hash === '#tiles') document.documentElement.classList.add('tiles-instant');
+</script>
+</head>
+
+<body>
+<a class="skip" href="#main">跳到正文</a>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="brand" href="index.html" aria-label="杨不尖的小站 首页">
+      <img src="assets/img/icon-180.png" alt="" width="30" height="30">
+      <strong data-site-name>杨不尖的小站</strong>
+    </a>
+
+    <nav class="site-nav" aria-label="主导航">
+      <a href="index.html" data-nav="home" class="is-active">起始页</a>
+      <a href="#tiles" data-nav="tiles">创意工坊</a>
+      <a href="rank.html" data-nav="rank">排行榜</a>
+      <a href="about.html" data-nav="about">关于本站</a>
+      <a href="changelog.html" data-nav="changelog">更新记录</a>
+    </nav>
+
+    <div class="head-actions">
+      <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="切换到夜间模式">
+        <span class="dot" aria-hidden="true"></span><span data-theme-label>夜读</span>
+      </button>
+      <button class="icon-btn" type="button" data-settings-toggle aria-label="打开设置" aria-expanded="false" aria-controls="settings-panel">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+    <h1 class="sr-only">杨不尖的小站 —— 起始页</h1>
+
+    <section class="start" aria-label="起始页">
+      <p class="eyebrow"><span data-date>2026 年 12 月 18 日 星期五</span></p>
+      <p class="clock"><span data-clock>09:41</span><span class="sec" data-sec>:00</span></p>
+      <p class="tagline">一间自己搭的小站：一件速算作品、一张云端榜，和一堆没做完的想法。</p>
+
+      <form class="search" role="search" data-search autocomplete="off">
+        <div class="search-field">
+          <button class="engine-btn" type="button" data-engine-trigger aria-haspopup="true" aria-expanded="false" aria-label="选择搜索引擎">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="16" height="16" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>
+            <span class="engine-name" data-engine-name>必应</span>
+            <svg class="caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="engine-menu" data-engine-menu hidden></div>
+          <label class="sr-only" for="q">搜索关键词或网址</label>
+          <input id="q" name="q" type="search" placeholder="搜索，或直接输入网址" data-q>
+          <button class="search-go" type="submit" aria-label="开始搜索">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+          </button>
+        </div>
+      </form>
+    </section>
+  </div>
+</main>
+
+<section class="below" aria-label="作品与入口">
+  <div class="wrap">
+    <a class="pick" href="2ndpage/math/index.html" data-pick aria-label="打开心算挑战">
+      <img class="pick-icon" src="assets/img/math-icon.svg" alt="" width="54" height="54">
+      <span class="pick-body">
+        <span class="pick-name">心算挑战<span class="pick-tag">推荐</span></span>
+        <span class="pick-desc" style="display:block">小学到大学四档限时口算，答错逐题给解题步骤，成绩进云端榜</span>
+      </span>
+      <span class="pick-go">开一局
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg>
+      </span>
+    </a>
+
+    <div class="dock" data-links-dock>
+      <span class="dock-label">常用入口</span>
+      <div style="display:contents" data-links></div>
+    </div>
+
+    <section class="intros" data-intros aria-label="作品介绍">
+      <div class="intro-grid" data-intro-grid></div>
+      <p class="intro-hint" data-intro-hint>作品介绍由各目录的 <code>introduce.txt</code> 自动生成，刷新页面即更新；投稿请到创意工坊底部。</p>
+    </section>
+  </div>
+</section>
+
+<div class="bottom-bar">
+  <button class="workshop-btn" type="button" data-to-tiles aria-controls="tiles">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+    <span>创意工坊</span>
+  </button>
+
+  <aside class="status-dock" data-status-dock aria-label="站点运行状态">
+    <div class="status-panel" id="status-panel" data-status-panel>
+      <div class="status-head">
+        <b>运行状态</b>
+        <span>数据只存在这台设备的浏览器里</span>
+      </div>
+      <dl class="status">
+        <div class="stat">
+          <dt>已运行</dt>
+          <dd><span data-stat="days">0</span><small>天</small></dd>
+          <em>建站 <span data-founded>2026.12.14</span></em>
+        </div>
+        <div class="stat">
+          <dt>本机访问</dt>
+          <dd><span data-stat="total">0</span><small>次</small></dd>
+          <em>今日 <span data-stat="today">0</span> 次</em>
+        </div>
+        <div class="stat">
+          <dt>作品</dt>
+          <dd><span data-stat="works">2</span><small>件</small></dd>
+          <em>打开 <span data-stat="plays">0</span> 次</em>
+        </div>
+        <div class="stat">
+          <dt>最近更新</dt>
+          <dd><span data-stat="updated">12.18</span></dd>
+          <em>版本 <span data-stat="version">v2.0.0</span></em>
+        </div>
+      </dl>
+      <div class="status-foot">
+        <span>© <span data-years>2026</span> 杨不尖的小站</span>
+        <span>杨博骞 · 本站不接第三方账号</span>
+      </div>
+    </div>
+    <button class="dock-trigger" type="button" data-status-trigger aria-expanded="false" aria-controls="status-panel" aria-label="展开站点运行状态">
+      <span class="pulse" aria-hidden="true"></span>
+      <span>站点状态</span>
+      <svg class="caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 15 6-6 6 6"/></svg>
+    </button>
+  </aside>
+</div>
+
+<section class="tiles-view" id="tiles" data-tiles-view inert aria-hidden="true" aria-labelledby="tiles-title">
+  <div class="tiles-inner">
+    <button class="back-home" type="button" data-tiles-back>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+      <span>返回首页</span>
+    </button>
+
+    <div class="tiles-head">
+      <div class="tiles-title">
+        <h2 id="tiles-title">创意工坊</h2>
+        <p>答题作品都摆在这里，点开看作者、题量和玩法，再决定进不进。</p>
+      </div>
+      <div class="tiles-actions">
+        <div class="seg" role="group" aria-label="作品排序方式">
+          <button type="button" data-tile-sort="recommend" class="is-on" aria-pressed="true">推荐</button>
+          <button type="button" data-tile-sort="hot" aria-pressed="false">热度</button>
+          <button type="button" data-tile-sort="new" aria-pressed="false">最新</button>
+        </div>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="切换到夜间模式">
+          <span class="dot" aria-hidden="true"></span><span data-theme-label>夜读</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="tiles-grid" data-tiles-track></div>
+
+    <a class="tiles-submit" href="mailto:panjuyu_0324@qq.com?subject=%E6%8A%95%E7%A8%BF%EF%BC%9A%E6%88%91%E7%9A%84%E4%BD%9C%E5%93%81" aria-label="投稿或联系站长">
+      <span class="tiles-submit-main">
+        <b>投稿 / 联系站长</b>
+        <p>想把自己的答题作品放上来？把 HTML 压缩包或链接发到邮箱，附上名称、署名和一句话简介。</p>
+      </span>
+      <span class="tiles-submit-mail">panjuyu_0324@qq.com</span>
+    </a>
+  </div>
+</section>
+
+<div class="tile-detail" data-tile-detail hidden>
+  <div class="tile-detail-mask" data-detail-close></div>
+  <div class="tile-card" role="dialog" aria-modal="true" aria-labelledby="tile-detail-name" tabindex="-1">
+    <div class="tile-card-head">
+      <img data-detail-icon src="assets/img/icon-512.png" alt="" width="60" height="60">
+      <div class="tile-card-title">
+        <span class="tile-card-tag" data-detail-tag>学科答题</span>
+        <h3 id="tile-detail-name" data-detail-name>心算挑战</h3>
+        <div class="tile-card-meta">
+          <span data-detail-author></span>
+          <span data-detail-since></span>
+          <span data-detail-views></span>
+        </div>
+      </div>
+    </div>
+    <div class="tile-card-body">
+      <p data-detail-desc></p>
+      <div class="tile-fields" data-detail-fields></div>
+    </div>
+    <div class="tile-card-foot">
+      <a class="tile-go" data-detail-go href="2ndpage/math/index.html" target="_blank" rel="noopener noreferrer">
+        <span data-detail-go-label>打开作品</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+      </a>
+      <button class="tile-close" type="button" data-detail-close>关闭</button>
+    </div>
+  </div>
+</div>
+
+<div class="settings" data-settings id="settings-panel" role="dialog" aria-modal="false" aria-labelledby="settings-title">
+  <div class="settings-head">
+    <h2 id="settings-title">设置</h2>
+    <button class="settings-close" type="button" data-settings-close aria-label="关闭设置">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+  </div>
+
+  <div class="field">
+    <span class="field-label">主题</span>
+    <div class="seg" role="group" aria-label="主题">
+      <button type="button" data-set-theme="auto" class="is-on" aria-pressed="true">跟随系统</button>
+      <button type="button" data-set-theme="paper" aria-pressed="false">纸感</button>
+      <button type="button" data-set-theme="night" aria-pressed="false">夜读</button>
+    </div>
+  </div>
+
+  <div class="field">
+    <span class="field-label">风格</span>
+    <div class="seg" role="group" aria-label="风格">
+      <button type="button" data-set-style="glass" class="is-on" aria-pressed="true">玻璃</button>
+      <button type="button" data-set-style="flat" aria-pressed="false">扁平</button>
+    </div>
+  </div>
+
+  <div class="field">
+    <span class="field-label">强调色</span>
+    <div class="swatches" role="group" aria-label="强调色">
+      <button type="button" class="swatch is-on" data-set-accent="clay" aria-pressed="true" style="background:#e2552d" aria-label="陶土橙"></button>
+      <button type="button" class="swatch" data-set-accent="moss" aria-pressed="false" style="background:#2f6e5b" aria-label="松墨绿"></button>
+      <button type="button" class="swatch" data-set-accent="indigo" aria-pressed="false" style="background:#3b5ba9" aria-label="靛青蓝"></button>
+      <button type="button" class="swatch" data-set-accent="plum" aria-pressed="false" style="background:#8d4a86" aria-label="梅子紫"></button>
+    </div>
+  </div>
+
+  <div class="field">
+    <span class="field-label">显示</span>
+    <div class="switch-row">
+      <span>显示日期</span>
+      <button type="button" class="switch" role="switch" aria-checked="true" data-set-date aria-label="显示日期"></button>
+    </div>
+    <div class="switch-row">
+      <span>秒数走字</span>
+      <button type="button" class="switch" role="switch" aria-checked="true" data-set-sec aria-label="秒数走字"></button>
+    </div>
+  </div>
+
+  <div class="settings-foot">
+    <span>所有设置只保存在这台设备的浏览器里，不上传服务器。</span>
+    <button class="reset-btn" type="button" data-set-reset>恢复默认设置</button>
+  </div>
+</div>
+
+<noscript>
+  <p style="max-width:640px;margin:24px auto;padding:0 20px;font-size:14px;color:#6e7788">
+    起始页的时钟、搜索与创意工坊需要 JavaScript。可以直接访问 <a href="2ndpage/math/index.html">/2ndpage/math/</a> 进入心算挑战。
+  </p>
+</noscript>
+
+<script src="assets/js/config.js" defer></script>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
