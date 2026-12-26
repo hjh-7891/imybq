@@ -6,8 +6,7 @@
 <title>全站排行榜 · 杨不尖的小站</title>
 <meta name="description" content="杨不尖的小站全站排行榜：按每件作品的全站打开次数算热度，从高到低排。">
 <meta name="theme-color" content="#f7f3ea">
-<link rel="icon" type="image/png" sizes="32x32" href="assets/img/icon-32.png">
-<link rel="apple-touch-icon" href="assets/img/icon-180.png">
+<link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
 <link rel="stylesheet" href="assets/css/style.css">
 <script src="assets/js/theme.js"></script>
 <script>
@@ -31,7 +30,7 @@
 <header class="site-head">
   <div class="wrap head-inner">
     <a class="brand" href="index.html" aria-label="杨不尖的小站 首页">
-      <img src="assets/img/icon-180.png" alt="" width="30" height="30">
+      <img src="assets/img/logo.svg" alt="" width="30" height="30">
       <strong>杨不尖的小站</strong>
     </a>
     <nav class="site-nav" aria-label="主导航">
@@ -57,7 +56,7 @@
     <div class="page-head">
       <p class="kicker">全站排行榜</p>
       <h1>谁被打开得最多</h1>
-      <p class="lead">热度不看手填的分数，只看真实的打开次数：从工坊卡片、详情页或这张榜上点进作品，都会给那件作品加一次。</p>
+      <p class="lead">热度不看手填的数字，只看真实打开次数：从工坊卡片、详情页或这张榜点进作品，都会给那件作品加一次。</p>
     </div>
 
     <div class="page-card">
@@ -75,14 +74,14 @@
 
       <h2>怎么算的</h2>
       <ul>
-        <li><strong>一次打开</strong>：从首页推荐卡、常用入口、创意工坊卡片详情里的「打开作品」、或这张榜点进作品，各算一次。</li>
+        <li><strong>一次打开</strong>：从首页推荐卡、常用入口、创意工坊详情里的「打开作品」，或这张榜点进作品，各算一次。</li>
         <li><strong>热度</strong>：直接等于该作品累计打开次数，工坊「热度」排序与这张榜都用它。</li>
-        <li><strong>存在哪</strong>：云端计数在 Cloudflare KV（<code>opens:totals</code>），接口 <code>/api/opens</code>；没绑 KV 或离线时自动退回本机 localStorage，只影响你自己看到的名次。</li>
-        <li><strong>防刷</strong>：同一 IP 每分钟最多记 60 次，超出直接丢弃；计数为近似值，不追求精确到个位。</li>
+        <li><strong>存在哪</strong>：云端计数在 Cloudflare KV（<code>opens:totals</code>），接口 <code>/api/opens</code>；没绑 KV 或离线时自动退回本机 localStorage。</li>
+        <li><strong>防刷</strong>：同一 IP 每分钟最多记 60 次，超出直接丢弃；计数是近似值。</li>
       </ul>
 
       <p class="page-foot">
-        <span>作者 杨博骞 · 2026-12-18</span>
+        <span>作者 杨博骞 · 2026-12-25</span>
         <a href="index.html#tiles">去创意工坊</a>
         <a href="index.html">回到起始页</a>
       </p>
@@ -122,8 +121,8 @@
     </div>
   </div>
   <div class="settings-foot">
-    <span>所有设置只保存在这台设备的浏览器里，不上传服务器。</span>
-    <button class="reset-btn" type="button" data-set-reset>恢复默认设置</button>
+    <span>设置只存在这台设备的浏览器里。</span>
+    <button class="reset-btn" type="button" data-set-reset>恢复默认</button>
   </div>
 </div>
 

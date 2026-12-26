@@ -4,10 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>更新记录 · 杨不尖的小站</title>
-<meta name="description" content="杨不尖的小站与站内作品的版本记录。">
+<meta name="description" content="杨不尖的小站的版本记录：首页、创意工坊、排行榜都在这里记。">
 <meta name="theme-color" content="#f7f3ea">
-<link rel="icon" type="image/png" sizes="32x32" href="assets/img/icon-32.png">
-<link rel="apple-touch-icon" href="assets/img/icon-180.png">
+<link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
 <link rel="stylesheet" href="assets/css/style.css">
 <script src="assets/js/theme.js"></script>
 <script>
@@ -15,7 +14,7 @@
     var d = document.documentElement, s = {};
     try { s = JSON.parse(localStorage.getItem('qlab:settings') || '{}') || {}; } catch (e) {}
     var mode = /^(auto|paper|night)$/.test(s.theme) ? s.theme : 'auto';
-    var dark = (mode === 'night') || (mode === 'auto' && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+    var dark = mode === 'night' || (mode === 'auto' && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
     d.setAttribute('data-theme', dark ? 'night' : 'paper');
     d.setAttribute('data-style', s.style === 'flat' ? 'flat' : 'glass');
     if (window.SITE_THEME) window.SITE_THEME.apply(d, s.accent || 'clay', dark);
@@ -31,7 +30,7 @@
 <header class="site-head">
   <div class="wrap head-inner">
     <a class="brand" href="index.html" aria-label="杨不尖的小站 首页">
-      <img src="assets/img/icon-180.png" alt="" width="30" height="30">
+      <img src="assets/img/logo.svg" alt="" width="30" height="30">
       <strong>杨不尖的小站</strong>
     </a>
     <nav class="site-nav" aria-label="主导航">
@@ -64,107 +63,30 @@
       <h2>小站</h2>
       <ul class="timeline">
         <li>
-          <time>2026-12-18 · v2.2.0</time>
-          <b>全站排行榜 + 打开次数统计</b>
+          <time>2026-12-25 · v3.0.0</time>
+          <b>重做一版，代码从头写起</b>
           <ul>
-            <li>新增 <code>/api/opens</code>：<code>GET</code> 读各作品累计打开次数，<code>POST { slug }</code> 给对应作品加一次，数据存在 KV 的 <code>opens:totals</code>。</li>
-            <li>新增「排行榜」页 <code>/rank.html</code>：按全站打开次数排名，带占比条、作者与上线日，顶部是站内总打开次数。</li>
-            <li>热度改为按打开次数计算：工坊「热度」排序、卡片上的「打开 N 次」、详情页的计数都读同一份统计，不再用 <code>config.js</code> 里手填的 hot。</li>
-            <li>首页推荐卡、常用入口、工坊详情「打开作品」、排行榜点进作品都会计一次；同 IP 每分钟最多记 60 次。</li>
-            <li>没绑 KV 或离线时自动退回本机 localStorage 计数，页面照常可用。</li>
-          </ul>
-        </li>
-        <li>
-          <time>2026-12-18 · v2.1.1</time>
-          <b>下线六科混考</b>
-          <ul>
-            <li>创意工坊、常用入口、推荐卡、作品介绍卡与作品目录页里都不再出现六科混考，工坊只剩心算挑战一件作品。</li>
-            <li>首页推荐卡换成心算挑战，状态栏作品数改为 1，文案里的「两件作品」统一改成一件。</li>
-            <li>六科的页面文件仍留在 <code>/2ndpage/quiz/</code>，只是不再作为站内入口。</li>
-          </ul>
-        </li>
-        <li>
-          <time>2026-12-18 · v2.1.0</time>
-          <b>首页收简：上方只留时间与搜索</b>
-          <ul>
-            <li>首屏只保留日期、时钟、介绍语和搜索框，一屏干净到底，不再被卡片挤满。</li>
-            <li>推荐作品卡、常用入口、作品介绍卡全部下移到首屏下方，向下滚动查看。</li>
-            <li>投稿 / 联系站长的入口改挂到创意工坊底部，作品介绍区只放作品卡，宽屏下两张卡自动撑满。</li>
-            <li>宽屏下首屏高度对齐一屏（<code>100vh</code> 减顶栏），不再露出半张卡片。</li>
-          </ul>
-        </li>
-        <li>
-          <time>2026-12-18 · v2.0.1</time>
-          <b>作品统一收进 <code>/2ndpage/</code></b>
-          <ul>
-            <li>所有游戏改为 <code>/2ndpage/项目名/文件名</code>：六科混考 <code>/2ndpage/quiz/</code>，心算挑战 <code>/2ndpage/math/index.html</code>、<code>math.html</code>、<code>info.html</code>。</li>
-            <li>工坊卡片、常用入口、详情浮窗、关于页与站内「小站」返回全部跟着改，旧路径不再存在。</li>
-            <li>接口地址不变（六科 <code>/api/rank</code>、心算 <code>/math-api/*</code>），CSP 与缓存头改挂到 <code>/2ndpage/*</code>。</li>
-            <li>创意工坊改成整屏上下滑动：从首页滑入，点「返回首页」或按 Esc 再滑回首页。</li>
-            <li>首页新增作品介绍卡：刷新时自动读各目录的 <code>introduce.txt</code> 与 <code>introduce.png</code> 生成，置顶卡是投稿与联系邮箱。</li>
-          </ul>
-        </li>
-        <li>
-          <time>2026-12-18 · v2.0.0</time>
-          <b>改名「杨不尖的小站」，并脱离 immae.top</b>
-          <ul>
-            <li>站名、图标、文案统一换新；不再接第三方账号，去掉账号入口与外部脚本。</li>
-            <li>心算挑战并入本站 <code>/2ndpage/math/</code>，接口改走 <code>/math-api/*</code>，与六科混考共用一次部署。</li>
-            <li>新增「关于本站」「更新记录」两页，导航改为起始页 / 创意工坊 / 关于本站 / 更新记录。</li>
-            <li>底部状态栏改为：已运行、本机访问、作品件数与打开次数、最近更新与版本。</li>
-          </ul>
-        </li>
-        <li>
-          <time>2026-12-18 · v1.0.1</time>
-          <b>起始页 + 创意工坊结构</b>
-          <ul>
-            <li>首页改为起始页：日期、大时钟、多引擎搜索、推荐作品、常用入口。</li>
-            <li>新增整屏创意工坊、作品详情浮窗、站点状态栏；主题、风格、强调色、日期与秒数可调。</li>
-            <li>六科混考移到 <code>/2ndpage/quiz/</code>，页内新增「小站」返回，支持 <code>/quiz/#rank</code>、<code>/quiz/#book</code> 直达。</li>
+            <li>首页回到最干净的样子：日期、大时钟、介绍语、多引擎搜索；推荐卡、常用入口、作品介绍卡都在首屏下方。</li>
+            <li>创意工坊改成整屏上下滑动，卡片点开是作品详情；底部保留投稿 / 联系站长入口。</li>
+            <li>新增全站排行榜 <code>/rank.html</code>：按作品真实打开次数排，热度就是打开次数。</li>
+            <li>新增 <code>/api/opens</code>：<code>GET</code> 读统计、<code>POST { slug }</code> 加一次，存 KV 的 <code>opens:totals</code>；没绑 KV 退回本机计数。</li>
+            <li>设置面板：主题、玻璃 / 扁平、四套强调色、日期与秒数开关，全部只存本机。</li>
           </ul>
         </li>
         <li>
           <time>2026-12-14 · v1.0.0</time>
-          <b>小站上线</b>
-          <p>六科混考首版：1800 题、三档年级、复活赛、逐题解析、分年级排行榜。</p>
+          <b>建站</b>
+          <ul>
+            <li>起始页 + 创意工坊的第一版，纯静态，部署在 Cloudflare Pages。</li>
+          </ul>
         </li>
       </ul>
 
-      <h2>六科混考 <span style="font-weight:400;color:var(--faint);font-size:13px">已下线 · 最后 v1.0.1</span></h2>
-      <ul class="timeline">
-        <li>
-          <time>2026-12-18 · v1.0.1</time>
-          <b>并入小站</b>
-          <p>页面移入 <code>/2ndpage/quiz/</code>，新增左上角「小站」返回与 <code>#rank</code>、<code>#book</code> 直达链接；玩法与题库不变。</p>
-        </li>
-        <li>
-          <time>2026-12-14 · v1.0.0</time>
-          <b>首版</b>
-          <p>六科各 300 题；7 年级 30 秒 / 200 分、8 年级 25 秒 / 250 分、9 年级 20 秒 / 300 分；错题额度 6 / 5 / 4，复活赛 2 次，结算逐题解析，分年级榜单。</p>
-        </li>
-      </ul>
-
-      <h2>心算挑战 <span style="font-weight:400;color:var(--faint);font-size:13px">当前 v3.3.0</span></h2>
-      <ul class="timeline">
-        <li>
-          <time>2026-12-18 · 并入小站</time>
-          <b>路径与接口迁移</b>
-          <p>页面放到 <code>/2ndpage/math/</code>，接口前缀由 <code>/api/</code> 改为 <code>/math-api/</code>，功能、题库与判定逻辑不变。</p>
-        </li>
-        <li>
-          <time>2026-12-07 · v3.3.0</time>
-          <b>点昵称看全部游玩记录</b>
-          <p>云端走只读接口 <code>/api/player?name=</code>，本机榜读本机记录；按单局得分降序，同分按时间新到旧，弹窗显示局数、最高分、平均分和逐局明细。</p>
-        </li>
-        <li>
-          <time>更早</time>
-          <b>v3.2.0 及之前</b>
-          <p>取消源码加密、作弊名单公示、封禁剩余时间提示、⚠ 判定卡、复活赛与错题解析等，详见项目内 README。</p>
-        </li>
-      </ul>
+      <h2>作品</h2>
+      <p>目前工坊里还没有作品。加作品的流程：把页面放进 <code>/2ndpage/&lt;slug&gt;/index.html</code>，在 <code>assets/js/config.js</code> 的 <code>games</code> 里加一项，再放一份 <code>introduce.txt</code>（可选 <code>introduce.png</code>），首页和工坊会自动带出来。</p>
 
       <p class="page-foot">
-        <span>最近更新 2026-12-18</span>
+        <span>作者 杨博骞 · 2026-12-25</span>
         <a href="about.html">关于本站</a>
         <a href="index.html">回到起始页</a>
       </p>
@@ -204,8 +126,8 @@
     </div>
   </div>
   <div class="settings-foot">
-    <span>所有设置只保存在这台设备的浏览器里，不上传服务器。</span>
-    <button class="reset-btn" type="button" data-set-reset>恢复默认设置</button>
+    <span>设置只存在这台设备的浏览器里。</span>
+    <button class="reset-btn" type="button" data-set-reset>恢复默认</button>
   </div>
 </div>
 

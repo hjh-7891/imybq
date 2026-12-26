@@ -64,7 +64,6 @@ export async function onRequest(context) {
     const data = await readTotals(env);
     return json({ ok: false, error: 'rate_limited', totals: data.totals, updated: data.updated }, 429);
   }
-  /* 先加限流计数，再累加打开次数 */
   await env.RANK.put(rlKey, String(used + 1), { expirationTtl: 60 });
 
   const data = await readTotals(env);
